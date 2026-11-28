@@ -3,6 +3,7 @@ include:
   - docker/matrix.yaml 
   - docker/misc.yaml 
   - docker/monitoring.yaml 
+  - docker/nextcloud.yaml 
   - docker/secoority.yaml 
 services:
   traefik:
@@ -24,6 +25,7 @@ services:
       backup-sp:
       vikunja:
       flatnotes:
+      nextcloud-aio:
     labels:
       - "com.centurylinklabs.watchtower.enable=true"
 
