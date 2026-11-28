@@ -1,7 +1,10 @@
 ---
 - name: Install msmtpd
+  become: true
   ansible.builtin.apt: pkg=msmtp-mta state=latest
 - name: Install msmtpd config file
+  become: true
   ansible.builtin.template: src=msmtprc.j2 dest=/etc/msmtprc
 - name: Install msmtpd aliases file
+  become: true
   ansible.builtin.copy: src=aliases dest=/etc/aliases

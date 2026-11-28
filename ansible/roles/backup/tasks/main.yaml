@@ -1,21 +1,26 @@
 ---
 - name: Setup backup remote
   when: inventory_hostname in groups['nine']
+  become: true
   block:
     - name: Create backup user
-      become: true
       ansible.builtin.user:
         name: backup-openost
         state: present
         shell: /bin/bash
     - name: Create backup directory
-      become: true
       ansible.builtin.file:
         path: "/srv/restic/backup-openost"
         state: directory
         owner: backup-openost
         group: backup-openost
         mode: "0700"
+    - name: Make sure permissions are correct
+      ansible.builtin.file:
+        path: "/srv/restic"
+        owner: root
+        group: root
+        mode: "0755"
 
 - name: Setup backup locally
   when: inventory_hostname in groups['ins']
