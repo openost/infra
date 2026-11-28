@@ -124,6 +124,7 @@
           Description=Encrypted restic backup
           Wants=network-online.target
           After=network-online.target
+          OnFailure=status-email@%n.service
 
           [Service]
           Type=oneshot
