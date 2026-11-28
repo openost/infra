@@ -8,6 +8,7 @@ services:
     volumes:
       - nextcloud_aio_mastercontainer:/mnt/docker-aio-config
       - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ../data/nextcloud:/mnt/ncdata
     devices: ["/dev/dri"]
     networks: 
       nextcloud-aio:
@@ -23,7 +24,7 @@ services:
       # DOCKER_API_VERSION: 1.44 # You can adjust the internally used docker api version with this variable. ⚠️⚠️⚠️ Warning: please note that only the default api version (unset this variable) is supported and tested by the maintainers of Nextcloud AIO. So use this on your own risk and things might break without warning. See https://github.com/nextcloud/all-in-one#how-to-adjust-the-internally-used-docker-api-version
       FULLTEXTSEARCH_JAVA_OPTIONS: "-Xms1024M -Xmx1024M"
       # TODO: remove hardcoded path in config (env file)
-      NEXTCLOUD_DATADIR: /home/open-ost/infra/docker/data/nextcloud
+      NEXTCLOUD_DATADIR: /mnt/ncdata
       # NEXTCLOUD_MOUNT: /home/open-ost/infra/docker/data/nextcloud
       NEXTCLOUD_UPLOAD_LIMIT: 1G
       NEXTCLOUD_MAX_TIME: 3600
