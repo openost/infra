@@ -24,7 +24,6 @@ services:
       synapse:
       backup-sp:
       vikunja:
-      flatnotes:
       nextcloud-aio:
     labels:
       - "com.centurylinklabs.watchtower.enable=true"
