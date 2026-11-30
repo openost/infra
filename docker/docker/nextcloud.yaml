@@ -26,7 +26,7 @@ services:
       # TODO: remove hardcoded path in config (env file)
       NEXTCLOUD_DATADIR: /mnt/ncdata
       # NEXTCLOUD_MOUNT: /home/open-ost/infra/docker/data/nextcloud
-      NEXTCLOUD_UPLOAD_LIMIT: 1G
+      NEXTCLOUD_UPLOAD_LIMIT: 2G
       NEXTCLOUD_MAX_TIME: 3600
       NEXTCLOUD_MEMORY_LIMIT: 512M
       # NEXTCLOUD_TRUSTED_CACERTS_DIR: /path/to/my/cacerts # CA certificates in this directory will be trusted by the OS of the nextcloud container (Useful e.g. for LDAPS) See https://github.com/nextcloud/all-in-one#how-to-trust-user-defined-certification-authorities-ca

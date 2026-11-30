@@ -21,8 +21,10 @@
       - python3-pip
 
 - name: Install systemd-email
+  become: true
   ansible.builtin.copy: src=systemd-email dest=/usr/local/bin/systemd-email mode=+x
 - name: Install status-email@.service
+  become: true
   ansible.builtin.copy: src=status-email@.service dest=/etc/systemd/system/status-email@.service
 
 - name: tux :3
