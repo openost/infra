@@ -8,6 +8,7 @@ set +a
 
 restic backup \
   /home/open-ost/infra/docker/data \
+  /mnt/ncdata \
   --exclude /home/open-ost/infra/docker/data/backup-sp \
   --host backup-openost
 

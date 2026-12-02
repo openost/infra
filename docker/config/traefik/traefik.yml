@@ -43,11 +43,22 @@ api:
   insecure: false
 
 log:
-  level: INFO
+  level: WARN
+  maxSize: 50MB
+  maxAge: 60
+  maxBackups: 60
+  compress: true
 
 accesslog: 
   filepath: /var/log/traefik/access.log
   format: json
+  filters:
+    retryAttempts: true
+    minDuration: 50ms
+    statusCodes: 
+      - "300-599"
+  fields:
+    defaultMode: drop
 
 experimental:
   plugins:
