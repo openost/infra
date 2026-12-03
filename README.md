@@ -10,7 +10,7 @@ Currently deployed are:
 | gamejam    | game-jam.open-ost.ch | our even fancier website for the game jam event |
 | synapse    | matrix.open-ost.ch   | matrix server                                   |
 | element    | element.open-ost.ch  | element instance                                |
-| flatnotes  | notes.open-ost.ch    | notes taking app                                |
+| nextcloud  | nc.open-ost.ch       | nextcloud instance                              |
 | vikunja    | vikunja.open-ost.ch  | task management app                             |
 | traefik    |                      | reverse proxy                                   |
 | watchtower |                      | container updater                               |
@@ -33,12 +33,11 @@ Have a look into [./ansible/](./ansible/) for more info.
 
 All relevant data is in `/home/open-ost` on the server.
 
-- `docker/data` is the data folder for the containers and should _NOT_ be
+- `infra/docker/data` is the data folder for the containers and should _NOT_ be
   committed
-- `docker/config` is the place for configif files and _SHOULD_ be
+- `infra/docker/config` is the place for configif files and _SHOULD_ be
   committed to preserve ssot
-- `~/open-ost.env` is the docker environment file. It's deployed via
-  Ansible.
+- `*.env` environment files deployed via Ansible.
 
 ## Deploying
 
