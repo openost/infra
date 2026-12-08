@@ -44,7 +44,7 @@ api:
 
 log:
   level: WARN
-  maxSize: 50MB
+  maxSize: 50
   maxAge: 60
   maxBackups: 60
   compress: true
