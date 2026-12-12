@@ -21,6 +21,7 @@ services:
       proxy:
       openost:
       gamejam:
+      member-mgr:
       synapse:
       backup-sp:
       vikunja:

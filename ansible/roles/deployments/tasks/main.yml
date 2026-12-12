@@ -15,6 +15,7 @@
     - vikunja
     - synapse
     - flatnotes
+    - member-mgr
 
 - name: Install docker environment file
   ansible.builtin.template:

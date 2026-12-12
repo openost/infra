@@ -44,6 +44,7 @@ services:
       VIKUNJA_SERVICE_PUBLICURL: https://vikunja.open-ost.ch/
       VIKUNJA_DATABASE_PATH: /db/vikunja.db
       VIKUNJA_MAILER_ENABLED: "true"
+      # TODO: put into overarching config and replace everywhere
       VIKUNJA_MAILER_HOST: "asmtp.mail.hostpoint.ch"
       VIKUNJA_MAILER_PORT: "465"
       VIKUNJA_MAILER_USERNAME: "info@open-ost.ch"

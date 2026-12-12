@@ -84,8 +84,37 @@ services:
       # - "traefik.http.middlewares.gamejam-ratelimit.ratelimit.period=1m"
       # - "traefik.http.middlewares.gamejam-ratelimit.ratelimit.burst=50"
 
+  member-mgr:
+    image: ghcr.io/omega-800/member-mgr:latest
+    volumes: 
+      - ../data/member-mgr:/data
+      - ../config/member-mgr:/config
+    networks:
+      member-mgr:
+    env_file: ~/member-mgr.env
+    environment:
+      MEMBER_MGR_CONFIG: /config/config.yaml
+    restart: unless-stopped
+    # TODO: isolate
+    labels:
+      - "com.centurylinklabs.watchtower.enable=true"
+
+      - "traefik.enable=true"
+      - "traefik.docker.network=member-mgr"
+
+      - "traefik.http.routers.member-mgr.rule=Host(`mgr.open-ost.ch`)"
+      - "traefik.http.routers.member-mgr.entrypoints=websecure"
+      - "traefik.http.routers.member-mgr.service=member-mgr"
+      - "traefik.http.routers.member-mgr.tls=true"
+      - "traefik.http.routers.member-mgr.tls.certresolver=letsencrypt"
+      - "traefik.http.services.member-mgr.loadbalancer.server.port=1234"
+
+      - "traefik.http.routers.member-mgr.middlewares=anubis@docker"
+
 networks:
   gamejam:
     name: gamejam
   openost:
     name: openost
+  member-mgr:
+    name: member-mgr
