@@ -1,0 +1,10 @@
+Liebe{% if gender == "m" %}r{% endif %} {{ first_name }} {{ last_name }}
+
+Vielen Dank für deine Anmeldung!
+ 
+Wir freuen uns auf ein kreatives und spannendes Game-Jam-Wochenende mit dir :)
+
+Bei Fragen kannst du dich gerne an uns unter info@open-ost.ch wenden.
+ 
+Liebe Grüsse
+Dein open\OST Vorstand

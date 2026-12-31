@@ -18,29 +18,29 @@ mail_configs:
     smtp_port: 465
     smtp_username: info@open-ost.ch
     additional_receiver: admin@open-ost.ch
-    additional_subject: "[Verein] Neue Anmeldung von {{first_name}} {{last_name}}"
+    additional_subject: "[Verein] Neue Anmeldung von {{ first_name }} {{ last_name }}"
     additional_body_path: /config/welcome/admin.txt
   game-jam-2026:
     use_mail: true
     from: info@open-ost.ch
     from_name: open\OST
-    subject: "Anmeldung am Open Game Jam"
+    subject: "Anmeldung Open Game Jam"
     body_path: /config/game-jam/2026/mail.txt
     smtp_host: asmtp.mail.hostpoint.ch
     smtp_port: 465
     smtp_username: info@open-ost.ch
     additional_receiver: admin@open-ost.ch
-    additional_subject: "[Game Jam 2026] Neue Anmeldung von {{first_name}} {{last_name}}"
+    additional_subject: "[Game Jam 2026] Neue Anmeldung von {{ first_name }} {{ last_name }}"
     additional_body_path: /config/game-jam/2026/admin.txt
   game-jam-2027:
     use_mail: true
     from: info@open-ost.ch
     from_name: open\OST
-    subject: "Anmeldung am Open Game Jam"
+    subject: "Anmeldung Open Game Jam"
     body_path: /config/game-jam/2027/mail.txt
     smtp_host: asmtp.mail.hostpoint.ch
     smtp_port: 465
     smtp_username: info@open-ost.ch
     additional_receiver: admin@open-ost.ch
-    additional_subject: "[Game Jam 2027] Neue Anmeldung von {{first_name}} {{last_name}}"
+    additional_subject: "[Game Jam 2027] Neue Anmeldung von {{ first_name }} {{ last_name }}"
     additional_body_path: /config/game-jam/2027/admin.txt
