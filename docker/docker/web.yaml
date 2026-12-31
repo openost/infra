@@ -109,6 +109,12 @@ services:
       - "traefik.http.routers.member-mgr.tls.certresolver=letsencrypt"
       - "traefik.http.services.member-mgr.loadbalancer.server.port=1234"
 
+      - "traefik.http.middlewares.mgr-cors.headers.accesscontrolalloworiginlistregex=^https://(game-jam|www)?\\.?open-ost\\.ch$"
+      - "traefik.http.middlewares.mgr-cors.headers.accesscontrolallowmethods=GET,POST,OPTIONS"
+      - "traefik.http.middlewares.mgr-cors.headers.accesscontrolallowheaders=Content-Type"
+      - "traefik.http.middlewares.mgr-cors.headers.addvaryheader=true"
+      - "traefik.http.routers.member-mgr.middlewares=mgr-cors"
+
 networks:
   gamejam:
     name: gamejam
