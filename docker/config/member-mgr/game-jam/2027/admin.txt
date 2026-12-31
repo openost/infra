@@ -1,4 +1,5 @@
 Neue Anmeldung von: {{ first_name }} {{ last_name }} ({{ gender }}), {{ email }}
+Teamname: {{ team }}
 Essen:
 - Freitag Abend: {{ food_1_e }}
 - Samstag Morgen: {{ food_2_m }}
@@ -7,4 +8,8 @@ Essen:
 - Sonntag Morgen: {{ food_3_m }}
 - Sonntag Mittag: {{ food_3_n }}
 Allergien: {{ allergies }}
-Teamname: {{ team }}
+Erfahrung:
+- Godot: {{ godot }}
+- Unity: {{ unity }}
+- Keine: {{ none }}
+- Andere: {{ other }}
