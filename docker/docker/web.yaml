@@ -109,8 +109,6 @@ services:
       - "traefik.http.routers.member-mgr.tls.certresolver=letsencrypt"
       - "traefik.http.services.member-mgr.loadbalancer.server.port=1234"
 
-      - "traefik.http.routers.member-mgr.middlewares=anubis@docker"
-
 networks:
   gamejam:
     name: gamejam
