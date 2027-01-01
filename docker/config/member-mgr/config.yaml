@@ -18,6 +18,7 @@ mail_configs:
     additional_receiver: admin@open-ost.ch
     additional_subject: "[Verein] Neue Anmeldung von {{ first_name }} {{ last_name }}"
     additional_body_path: /config/welcome/admin.txt
+  /data/members.sqlite:
   /data/game-jam-2026.sqlite:
     subject: "Anmeldung Open Game Jam"
     body_path: /config/game-jam/2026/mail.txt
