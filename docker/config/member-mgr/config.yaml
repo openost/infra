@@ -11,6 +11,7 @@ mail:
     from: info@open-ost.ch
     from_name: open\OST
     subject: "Wilkommen bei der open\\OST!"
+    root_template: /config/template.html
     body_path: /config/welcome/mail.txt
     smtp_host: asmtp.mail.hostpoint.ch
     smtp_port: 465
