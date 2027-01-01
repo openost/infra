@@ -3,7 +3,7 @@ addr: 0.0.0.0:1234
 db: /data/members.sqlite
 create_db: true
 log_info: true
-altcha_config:
+altcha:
   use_altcha: true
 mail_configs:
   default:
