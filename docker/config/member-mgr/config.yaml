@@ -6,7 +6,7 @@ log_info: true
 altcha_config:
   use_altcha: true
 mail_configs:
-  /data/members.sqlite:
+  default:
     use_mail: true
     from: info@open-ost.ch
     from_name: open\OST
@@ -19,13 +19,11 @@ mail_configs:
     additional_subject: "[Verein] Neue Anmeldung von {{ first_name }} {{ last_name }}"
     additional_body_path: /config/welcome/admin.txt
   /data/game-jam-2026.sqlite:
-    use_mail: true
     subject: "Anmeldung Open Game Jam"
     body_path: /config/game-jam/2026/mail.txt
     additional_subject: "[Game Jam 2026] Neue Anmeldung von {{ first_name }} {{ last_name }}"
     additional_body_path: /config/game-jam/2026/admin.txt
   /data/game-jam-2027.sqlite:
-    use_mail: true
     subject: "Anmeldung Open Game Jam"
     body_path: /config/game-jam/2027/mail.txt
     additional_subject: "[Game Jam 2027] Neue Anmeldung von {{ first_name }} {{ last_name }}"
