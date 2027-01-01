@@ -1,15 +1,15 @@
-Neue Anmeldung von: {{ first_name }} {{ last_name }} ({{ gender }}), {{ email }}
-Teamname: {{ team }}
+Neue Anmeldung von: {{ first_name }} {{ ?.last_name }} ({{ ?.gender }}), {{ email }}
+Teamname: {{ ?.team }}
 Essen:
-- Freitag Abend: {{ food_1_e }}
-- Samstag Morgen: {{ food_2_m }}
-- Samstag Mittag: {{ food_2_n }}
-- Samstag Abend: {{ food_2_e }}
-- Sonntag Morgen: {{ food_3_m }}
-- Sonntag Mittag: {{ food_3_n }}
-Allergien: {{ allergies }}
+- Freitag Abend: {{ ?.food_1_e }}
+- Samstag Morgen: {{ ?.food_2_m }}
+- Samstag Mittag: {{ ?.food_2_n }}
+- Samstag Abend: {{ ?.food_2_e }}
+- Sonntag Morgen: {{ ?.food_3_m }}
+- Sonntag Mittag: {{ ?.food_3_n }}
+Allergien: {{ ?.allergies }}
 Erfahrung:
-- Godot: {{ godot }}
-- Unity: {{ unity }}
-- Keine: {{ none }}
-- Andere: {{ other }}
+- Godot: {{ ?.godot }}
+- Unity: {{ ?.unity }}
+- Keine: {{ ?.none }}
+- Andere: {{ ?.other }}
