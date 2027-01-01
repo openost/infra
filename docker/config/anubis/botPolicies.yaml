@@ -2,9 +2,13 @@ bots:
   - import: (data)/meta/default-config.yaml
   - import: (data)/crawlers/_allow-good.yaml
   - import: (data)/bots/_deny-pathological.yaml
+  
+  - name: allow-assets
+    path_regex: "^/assets/.*\\.(png|svg|jpg|jpeg|webp|avif|gif|mp4|webm)"
+    action: ALLOW
 
   - name: keep-internet-working
-    path_regex: "^/(\.well-known/|robots\.txt|favicon\.ico)"
+    path_regex: "^/(\\.well-known/|robots\\.txt|favicon\\.ico)"
     action: ALLOW
 
   - name: browser
@@ -14,7 +18,7 @@ bots:
       adjust: 0
 
   - name: suspicious-path
-    path_regex: "^/(login|signup|admin|wp-admin|xmlrpc\\.php)"
+    path_regex: "^/(login|signup|admin|wp-admin|xmlrpc\\.php|\\.git)"
     action: WEIGH
     weight:
       adjust: 10
